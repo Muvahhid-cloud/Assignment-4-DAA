@@ -1,0 +1,10 @@
+dataset,n,edges,isDAG,scc_count,largest_scc_size,tarjan_visits,tarjan_edges,kahn_pops,kahn_pushes,dagsp_relaxations,elapsed_ms,source,critical_path_length,critical_path_nodes
+dataset_1.json,6,9,false,2,5,6,9,2,1,1,2,0,1
+dataset_2.json,7,21,false,1,7,7,21,1,0,0,0,0,0
+dataset_3.json,10,22,false,1,10,10,22,1,0,0,0,0,0
+dataset_4.json,12,45,false,1,12,12,45,1,0,0,0,0,0
+dataset_5.json,15,90,false,1,15,15,90,1,0,0,0,0,0
+dataset_6.json,20,54,false,1,20,20,54,1,0,0,0,0,0
+dataset_7.json,25,171,false,1,25,25,171,1,0,0,0,0,0
+dataset_8.json,30,73,false,1,30,30,73,1,0,0,0,0,0
+tasks.json,8,7,false,6,3,8,7,6,4,3,0,4,8
